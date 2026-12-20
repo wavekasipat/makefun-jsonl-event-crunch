@@ -1,3 +1,5 @@
 .makefun/*
 !.makefun/owner.json
 _run/
+__pycache__/
+*.pyc
